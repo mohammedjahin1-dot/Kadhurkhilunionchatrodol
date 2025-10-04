@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>১নং কধুরখীল ইউনিয়ন ছাত্রদল</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero">
+    <h1>১নং কধুরখীল ইউনিয়ন ছাত্রদল</h1>
+    <p>শহীদ জিয়ার আদর্শে গড়া দল জাতীয়তাবাদী ছাত্রদল</p>
+    <a class="btn" href="#join">আমাদের সাথে যোগ দিন</a>
+  </header>
+
+  <nav class="navbar">
+    <a href="#about">আমাদের সম্পর্কে</a>
+    <a href="#vision">ভিশন</a>
+    <a href="#news">খবর</a>
+    <a href="#join">যোগ দিন</a>
+  </nav>
+
+  <section id="about" class="card">
+    <h2>আমাদের সম্পর্কে</h2>
+    <p>এখানে আপনি ইউনিয়ন ছাত্রদলের সম্পর্কে তথ্য লিখতে পারবেন।</p>
+  </section>
+
+  <section id="vision" class="card">
+    <h2>আমাদের ভিশন</h2>
+    <ul>
+      <li>ছাত্রদের অধিকার আদায়</li>
+      <li>শিক্ষার মানোন্নয়ন</li>
+      <li>জাতীয়তাবাদী আদর্শ প্রতিষ্ঠা</li>
+    </ul>
+  </section>
+
+  <section id="news" class="card">
+    <h2>সাম্প্রতিক খবর</h2>
+    <article>
+      <h3>শীঘ্রই আপডেট আসছে...</h3>
+      <p>আপনি এখান থেকে নিজের খবর/নোটিশ যুক্ত করতে পারবেন।</p>
+    </article>
+  </section>
+
+  <section id="join" class="card">
+    <h2>আমাদের সাথে যোগ দিন</h2>
+    <form>
+      <label>নাম:<br><input type="text" name="name" required></label><br><br>
+      <label>ইমেইল:<br><input type="email" name="email" required></label><br><br>
+      <label>বার্তা:<br><textarea name="message" rows="4"></textarea></label><br><br>
+      <button type="submit">সাবমিট</button>
+    </form>
+  </section>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> ১নং কধুরখীল ইউনিয়ন ছাত্রদল</p>
+  </footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
